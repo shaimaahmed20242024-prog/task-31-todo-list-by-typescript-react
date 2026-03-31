@@ -1,0 +1,67 @@
+body {
+  background-color: #0093E9;
+  font-family: GemunuLibre;
+}
+
+.page {
+  background-color: #FBFBFB;
+}
+
+.create-task {
+  background-color: #0093E9;
+  color: white;
+}
+
+form {
+  border: #0093E9 solid 2px;
+}
+
+.deleteToggleTask {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+input {
+  height: 40px;
+  border: 2px solid #0093E9;
+  border-radius: 0px;
+  /* cursor: pointer; */
+}
+.ckeckBox
+{
+  width: 40px;
+}
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+}
+
+/* @font-face {
+  font-family: "GemunuLibre";
+  src: url("/fonts/GemunuLibre-Light.ttf")format("truetype");
+  font-weight: 400;
+} */
+
+ul {
+  gap: 100px;
+}
+
+ul li a {
+  color: black;
+}
+
+
+.tab.active {
+  color: #0093E9;
+  border-bottom: 2px solid #007bff;
+  font-weight: bold;
+}
+
+button {
+  background-color: #FBFBFB;
+  color: #0093E9;
+  border-bottom: 2px solid #007bff;
+  font-weight: bold;
+}
